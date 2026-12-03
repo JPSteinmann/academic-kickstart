@@ -19,6 +19,16 @@ date_format = "Jan 2006"
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 
 [[item]]
+  organization = "Jan-Philip Steinmann, Miriam Kiene"
+  organization_url = ""
+  title = "Variant or invariant? The role of religiosity in juvenile delinquency across socioeconomic status and gender"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-12-03"
+  date_end = ""
+  description = "This study moves beyond the average effects of religiosity on juvenile delinquency and examines whether these effects vary across sociodemographic groups. Drawing on the “complex religion” literature and social capital theory, we test contrasting hypotheses about variance and invariance for socioeconomic status and gender. Survey data, collected in 2024, come from a representative sample of over 6,000 Christian and Muslim ninth-grade adolescents in Germany. Using logistic regression with cluster-robust standard errors, we estimated two- and three-way interactions and calculated predicted probabilities, average marginal effects, and second differences. Empirically, the religiosity-delinquency link exhibits a curvilinear pattern for violent offenses, whereas it is linear for property offenses. For both offense types, the religiosity-delinquency link is largely invariant across socioeconomic status and gender. The results remain consistent across a variety of robustness checks. Given that major criminological theories treat religiosity as protective against delinquency, the absence of a general protective effect points to a blind spot that future theoretical work should address."
+
+[[item]]
   organization = "Mona Victoria Gröneweg, Barbara Bergmann, Jan-Philip Steinmann"
   organization_url = ""
   title = "Religiosity, fundamentalism, and gender-role values among Christian and Muslim youth"
@@ -27,16 +37,6 @@ date_format = "Jan 2006"
   date_start = "2026-11-16"
   date_end = ""
   description = "This article examines gender-role values among Christian and Muslim adolescents with varying levels of religiosity. It asks whether religious fundamentalism, rather than religious affiliation or religiosity alone, is the key factor driving such values. We used representative school survey data from seventh graders in Germany collected in 2022 (N = 3,631). Findings show that Muslim adolescents are more likely to support patriarchal gender-role values than their Christian counterparts, although differences are moderate in size. These differences are more pronounced for traditional domestic gender roles than for attitudes toward equal educational opportunities. Religious fundamentalism mediates the relationship between religious affiliation and patriarchal gender-role values. It also accounts for a substantial share of the association between religiosity and gender-role values but only among Christians not among Muslims. For female adolescents findings indicate a partial mediation suggesting that there are other aspects of religiosity which are also relevant to their gender-role values besides fundamentalist attitudes. The findings highlight religious fundamentalism and not religiosity as the central correlate of patriarchal gender-role values and challenges stereotypes that portray Islam as inherently linked to patriarchy."
-
-[[item]]
-  organization = "Jan-Philip Steinmann, Miriam Kiene"
-  organization_url = ""
-  title = "Variant or invariant? The role of religiosity in juvenile delinquency across socioeconomic status and gender"
-  url = ""
-  certificate_url = ""
-  date_start = "2026-10-02"
-  date_end = ""
-  description = "This study moves beyond the average effects of religiosity on juvenile delinquency and examines whether these effects vary across sociodemographic groups. Drawing on the “complex religion” literature and social capital theory, we test contrasting hypotheses about variance and invariance for socioeconomic status and gender. Survey data (collected in 2022 and 2024) come from two representative samples of over 11,000 ninth-grade adolescents in Germany. Using logistic regression with cluster-robust standard errors, we estimated interactions and calculated predicted probabilities, average marginal effects, and second differences. Empirically, the religiosity-delinquency link exhibits a curvilinear pattern for violent offenses and a diminishing protective effect of religiosity for property offenses. The (in)variance of the religiosity-delinquency link across socioeconomic status and gender depends on the type of offense: whereas the relationship is invariant for violent offenses, it varies for property offenses. The results remain consistent across a variety of robustness checks. Given that major criminological theories treat religiosity as protective against delinquency, the absence of a general protective effect for violent offenses and the finding that its protective effect for property offenses is limited to adolescents with low socioeconomic status and female adolescents reveal a critical blind spot that future theoretical work should address."
 
 [[item]]
   organization = "Yvonne Krieg, Jan-Philip Steinmann"
