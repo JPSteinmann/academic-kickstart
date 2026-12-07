@@ -21,6 +21,16 @@ date_format = "Jan 2006"
 [[item]]
   organization = "Jan-Philip Steinmann, Miriam Kiene"
   organization_url = ""
+  title = "Religion and hate crime offending among adolescents: a between- and within-individual perspective"
+  url = ""
+  certificate_url = ""
+  date_start = "2026-12-07"
+  date_end = ""
+  description = "The role of religion in adolescent hate crime perpetration has yet to be examined from an offender-oriented perspective. Drawing on the boundary-making approach, we distinguish religious importance from fundamentalism and examine their relationship to hate crime involvement. Using two-wave panel data from religiously affiliated seventh and ninth graders in Germany (2022 and 2024) and hybrid random-effects logistic regression, we decompose between- and within-individual effects. The results show that religious importance is unrelated to hate crime perpetration. Fundamentalism, however, shows strong between-individual effects and tentative within-individual effects, outperforming religious importance. Thus, fundamentalism, rather than religiosity per se, appears relevant to adolescent hate crime perpetration."
+
+[[item]]
+  organization = "Jan-Philip Steinmann, Miriam Kiene"
+  organization_url = ""
   title = "Variant or invariant? The role of religiosity in juvenile delinquency across socioeconomic status and gender"
   url = ""
   certificate_url = ""
