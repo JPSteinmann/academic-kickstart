@@ -10,7 +10,7 @@ authors:
 superuser: true
 
 # Role/position
-role:  researcher
+role: Postdoctoral researcher
 
 # Organizations/Affiliations
 organizations:
